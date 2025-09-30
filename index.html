@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClinicMate - Healthcare Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-clinic-medical"></i>
+                    <h1>ClinicMate</h1>
+                </div>
+                <div class="user-info">
+                    <span>Dr. Maria Santos</span>
+                    <div class="user-avatar">MS</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-links">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-user-injured"></i> Patients</a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+                <li><a href="#"><i class="fas fa-file-invoice-dollar"></i> Billing</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> BHW Connect</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <ul class="sidebar-menu">
+                    <li><a href="#" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-user-plus"></i> Register Patient</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-plus"></i> Schedule Appointment</a></li>
+                    <li><a href="#"><i class="fas fa-stethoscope"></i> Clinical Notes</a></li>
+                    <li><a href="#"><i class="fas fa-pills"></i> Pharmacy</a></li>
+                    <li><a href="#"><i class="fas fa-receipt"></i> Billing & Invoices</a></li>
+                    <li><a href="#"><i class="fas fa-chart-bar"></i> Reports</a></li>
+                    <li><a href="#"><i class="fas fa-user-shield"></i> User Management</a></li>
+                </ul>
+            </div>
+
+            <!-- Content Area -->
+            <div class="content">
+                <div class="content-header">
+                    <h2>Dashboard Overview</h2>
+                    <div>
+                        <button class="btn btn-outline"><i class="fas fa-print"></i> Print Report</button>
+                        <button class="btn btn-primary"><i class="fas fa-plus"></i> New Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Dashboard Cards -->
+                <div class="dashboard-cards">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Today's Appointments</div>
+                            <div class="card-icon">
+                                <i class="fas fa-calendar-day"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">12</div>
+                        <div class="card-change">+2 from yesterday</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Patients Registered</div>
+                            <div class="card-icon">
+                                <i class="fas fa-user-injured"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">1,247</div>
+                        <div class="card-change">+15 this week</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Pending BHW Tasks</div>
+                            <div class="card-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">8</div>
+                        <div class="card-change">3 critical</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Monthly Revenue</div>
+                            <div class="card-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">₱42,580</div>
+                        <div class="card-change">+12% from last month</div>
+                    </div>
+                </div>
+
+                <!-- Today's Appointments Table -->
+                <h3>Today's Appointments</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Patient Name</th>
+                                <th>Contact</th>
+                                <th>Purpose</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>8:30 AM</td>
+                                <td>Juan Dela Cruz</td>
+                                <td>0917-123-4567</td>
+                                <td>Follow-up Checkup</td>
+                                <td><span class="status status-arrived">Arrived</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>9:15 AM</td>
+                                <td>Maria Santos</td>
+                                <td>0918-765-4321</td>
+                                <td>Consultation</td>
+                                <td><span class="status status-scheduled">Scheduled</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>10:00 AM</td>
+                                <td>Roberto Garcia</td>
+                                <td>0927-555-8899</td>
+                                <td>Vaccination</td>
+                                <td><span class="status status-done">Done</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>11:00 AM</td>
+                                <td>Elena Rodriguez</td>
+                                <td>0933-444-1122</td>
+                                <td>Blood Test</td>
+                                <td><span class="status status-no-show">No-Show</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- BHW Connect Module -->
+                <div class="bhw-module">
+                    <div class="bhw-header">
+                        <h3><i class="fas fa-users"></i> Barangay Health Worker Connect</h3>
+                        <button class="btn btn-primary"><i class="fas fa-plus"></i> New Referral</button>
+                    </div>
+                    <p>Monitor and manage community health worker tasks and referrals.</p>
+                    
+                    <div class="bhw-tasks">
+                        <div class="bhw-task">
+                            <div class="task-header">
+                                <div class="task-patient">Juan Dela Cruz</div>
+                                <div class="task-priority">High Priority</div>
+                            </div>
+                            <div class="task-details">
+                                <div><strong>Address:</strong> Near the Blue House, Purok 5</div>
+                                <div><strong>Task:</strong> Blood Pressure Monitoring</div>
+                                <div><strong>Assigned BHW:</strong> Lorna Santos</div>
+                            </div>
+                            <div class="task-actions">
+                                <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-edit"></i> Update
+                                </button>
+                                <button class="btn btn-primary" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-check"></i> Complete
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="bhw-task">
+                            <div class="task-header">
+                                <div class="task-patient">Elena Rodriguez</div>
+                                <div class="task-priority">Medium Priority</div>
+                            </div>
+                            <div class="task-details">
+                                <div><strong>Address:</strong> Beside the Sari-sari Store, Purok 3</div>
+                                <div><strong>Task:</strong> Medication Follow-up</div>
+                                <div><strong>Assigned BHW:</strong> Carlos Reyes</div>
+                            </div>
+                            <div class="task-actions">
+                                <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-edit"></i> Update
+                                </button>
+                                <button class="btn btn-primary" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-check"></i> Complete
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="bhw-task">
+                            <div class="task-header">
+                                <div class="task-patient">Roberto Garcia</div>
+                                <div class="task-priority">Critical</div>
+                            </div>
+                            <div class="task-details">
+                                <div><strong>Address:</strong> Across the Elementary School</div>
+                                <div><strong>Task:</strong> High BP Alert - 160/100 mmHg</div>
+                                <div><strong>Assigned BHW:</strong> Lorna Santos</div>
+                            </div>
+                            <div class="task-actions">
+                                <button class="btn btn-outline" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-edit"></i> Update
+                                </button>
+                                <button class="btn btn-primary" style="padding: 5px 10px; font-size: 12px;">
+                                    <i class="fas fa-check"></i> Complete
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>ClinicMate - Healthcare Management System &copy; 2023 | Designed for Philippine Community Health Centers</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
